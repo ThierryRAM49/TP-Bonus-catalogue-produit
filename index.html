@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="w3.css"> 
+  <title>Catalogue de Produits</title>
+  
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Catalogue de Produits</h1>
+    
+    <!-- Champ de recherche -->
+    <div class="search-container">
+        <label for="recherche">Rechercher :</label>
+    <input type="text" id="recherche" placeholder="Entrez un mot-clé..." />
+	</div>
+	
+    <!-- Boutons de filtre -->
+    <div class="filters-container">
+      <button class="btn-filtre active" data-categorie="Tous">Tous</button>
+      <button class="btn-filtre" data-categorie="Électronique">Électronique</button>
+      <button class="btn-filtre" data-categorie="Livres">Livres</button>
+      <button class="btn-filtre" data-categorie="Vêtements">Vêtements</button>
+    </div>
+  </header>
+
+  <!-- Conteneur des produits -->
+  <main id="conteneur-produits"></main>
+
+  <!-- Message "Aucun résultat" -->
+  <p id="aucun-resultat" class="hidden">Aucun produit ne correspond à vos critères.</p>
+
+  
+</body>
+</html>
